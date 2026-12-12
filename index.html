@@ -218,7 +218,7 @@ footer .fl a:hover{color:var(--ink)}
       <a class="btn pri dl" href="#"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>Download for Mac</a>
       <a class="btn sec" href="#features">See what it does</a>
     </div>
-    <p class="req">Free · macOS 14 Sonoma or later · Version 1.3.0</p>
+    <p class="req">Free · macOS 14 Sonoma or later</p>
 
     <div class="stage">
       <div class="win" role="img" aria-label="The Unweight app showing its Overview screen">
@@ -370,7 +370,7 @@ footer .fl a:hover{color:var(--ink)}
     <h2 class="grad">Lighter in a minute.</h2>
     <p>Download Unweight, drag it to Applications, and see what your Mac has been carrying.</p>
     <div class="ctas">
-      <a class="btn pri dl" href="#"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Download Unweight 1.3.0</a>
+      <a class="btn pri dl" href="#"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Download Unweight</a>
       <a class="btn sec gh" href="#">View on GitHub</a>
     </div>
     <p class="req">Free · .dmg · macOS 14 Sonoma or later</p>
@@ -382,15 +382,15 @@ footer .fl a:hover{color:var(--ink)}
   <div class="wrap">
     <span class="brand">Unweight</span>
     <span>Memory and storage care for macOS.</span>
-    <div class="fl"><a class="gh" href="#">GitHub</a><a class="dl" href="#">Releases</a></div>
+    <div class="fl"><a class="gh" href="#">GitHub</a><a class="dl" href="#" download>Download</a></div>
   </div>
 </footer>
 
 <script>
 {
-  // Change these when the release repo is set up.
-  const REPO = 'https://github.com/Unweight/unweight';
-  const DOWNLOAD = REPO + '/releases/latest';
+  // The DMG is hosted with the site, under a name that never changes, so links always get the newest build.
+  const REPO = 'https://github.com/Unweight';
+  const DOWNLOAD = 'downloads/Unweight.dmg';
   document.querySelectorAll('.dl').forEach(a => a.href = DOWNLOAD);
   document.querySelectorAll('.gh').forEach(a => a.href = REPO);
 
